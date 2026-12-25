@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#fff0f5">
+    <meta name="description" content="กาลครั้งหนึ่งที่ค่าย TOBEIT70 มีเรื่องราวของเราที่อยากเล่าให้ฟัง">
+    <title>กาลครั้งหนึ่ง ณ TOBEIT70</title>
+    <link href="https://fonts.googleapis.com/css2?family=Mali:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css.css">
+</head>
+<body>
+    <div class="heart-field" aria-hidden="true">
+        <i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i>
+        <i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i><i>♡</i><i>♥</i>
+    </div>
+    <div class="page">
+        <header class="topbar">
+            <a href="#" aria-label="กลับไปเริ่มเรื่อง">
+                <img class="brand-logo" src="pinmook/tobeit70.webp" alt="TOBEIT70">
+            </a>
+        </header>
+
+        <main>
+            <section class="story-card" aria-label="คลิปแอนิเมชันและจดหมาย">
+                <div class="story-top">
+                    <span class="story-count" id="story-count">หน้า 1 จาก 2</span>
+                </div>
+                <div class="progress-track" id="progress-track" role="progressbar" aria-label="ความคืบหน้าของเรื่องราว" aria-valuemin="1" aria-valuemax="2" aria-valuenow="1">
+                    <div class="progress-bar" id="progress-bar"></div>
+                </div>
+
+                <article class="scene animation-scene" data-scene>
+                    <h2>กาลครั้งหนึ่ง ณ TOBEIT70</h2>
+                    <iframe
+                        class="animation-frame"
+                        id="animation-frame"
+                        src="animated_explainer.html"
+                        title="แอนิเมชันเล่าเรื่องที่ค่าย TOBEIT70"
+                        loading="lazy"
+                        allowfullscreen
+                        tabindex="0"></iframe>
+                </article>
+
+                <article class="scene" data-scene hidden>
+                    <div class="letter-stage">
+                        <h2>ปิ่นมุก<br><span class="accent"></span></h2>
+                        <button class="envelope-button" id="open-letter" type="button" aria-label="กดเพื่อเปิดจดหมาย">
+                            <span class="envelope-shape" aria-hidden="true"></span>
+                            <span class="envelope-flap" aria-hidden="true"></span>
+                            <span class="envelope-seal" aria-hidden="true">♥</span>
+                        </button>
+                        <div class="reveal-content" id="reveal-content" hidden>
+                            <div class="memory-photos" aria-label="รูปภาพของเธอ">
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/025a14a9-673d-4345-97f3-8549bd37ea0e.jpg" alt="เธอในชุดสีน้ำเงินที่โรงเรียน" fetchpriority="high">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/06bdba43-d829-4f48-9539-66b3136782b6.jpg" alt="เธอชูสองนิ้วในชุดนักเรียน" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/2757e28e-9ec5-4d89-aaad-73c3778e8d65.jpg" alt="เธอยิ้มในชุดนักเรียนสีขาว" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/985453bc-b1be-45fa-8e65-f2c4e11ca0b9.jpg" alt="เธอยิ้มในชุดนักเรียนสีเทา" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/5fde96dc-8745-4523-a3ef-1d9fece11317.jpg" alt="เธอนั่งพักในชุดสีน้ำเงิน" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/6bdd9cb1-570f-458f-8640-ae1041c9fb94.jpg" alt="เธอสวมชุดสีน้ำเงินและผ้าพันคอสีขาว" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/7c68e26e-0e57-4e49-914c-02b30522e618.jpg" alt="ภาพยิ้มของเธอในชุดสีส้ม" loading="lazy">
+                                </button>
+                                <button class="memory-photo" type="button">
+                                    <img src="pinmook/737f7444-627b-4c68-91d1-ee0dd055d499.jpg" alt="เธอยิ้มในชุดสีส้ม" loading="lazy">
+                                </button>
+                            </div>
+                            <h2 class="question-title">เป็นแฟนกันไหม?</h2>
+                            <div class="answer-actions">
+                                <button class="button button-primary" id="yes-button" type="button">เป็นแฟนกันนะ</button>
+                                <button class="button button-quiet" id="no-button" type="button">ไม่เป็นแฟนกัน</button>
+                            </div>
+                            <p class="answer-status" id="answer-status" aria-live="polite"></p>
+                        </div>
+                    </div>
+                </article>
+
+                <nav class="scene-nav" aria-label="ควบคุมเรื่องราว">
+                    <span class="nav-spacer"></span>
+                    <button class="button button-primary" id="next-button" type="button">ไปเปิดจดหมาย →</button>
+                </nav>
+            </section>
+        </main>
+
+    </div>
+
+    <dialog class="love-dialog" id="love-dialog" aria-labelledby="dialog-title">
+        <span class="dialog-heart" aria-hidden="true">♡</span>
+        <h1 id="dialog-title">ปิ่นมุก ไอ้อ้วน</h1>
+        <button class="dialog-close" id="close-dialog" type="button">ตกลง</button>
+    </dialog>
+
+    <dialog class="photo-dialog" id="photo-dialog" aria-label="รูปภาพขยาย">
+        <button class="photo-dialog-close" id="photo-dialog-close" type="button" aria-label="ปิดรูป">×</button>
+        <img id="zoomed-photo" alt="">
+    </dialog>
+
+    <script>
+        const scenes = Array.from(document.querySelectorAll("[data-scene]"));
+        const storyCount = document.querySelector("#story-count");
+        const progressTrack = document.querySelector("#progress-track");
+        const progressBar = document.querySelector("#progress-bar");
+        const nextButton = document.querySelector("#next-button");
+        const animationFrame = document.querySelector("#animation-frame");
+        const openLetterButton = document.querySelector("#open-letter");
+        const revealContent = document.querySelector("#reveal-content");
+        const yesButton = document.querySelector("#yes-button");
+        const noButton = document.querySelector("#no-button");
+        const answerStatus = document.querySelector("#answer-status");
+        const loveDialog = document.querySelector("#love-dialog");
+        const closeDialog = document.querySelector("#close-dialog");
+        const photoDialog = document.querySelector("#photo-dialog");
+        const photoDialogClose = document.querySelector("#photo-dialog-close");
+        const zoomedPhoto = document.querySelector("#zoomed-photo");
+        let photoTrigger;
+        let currentScene = 0;
+        let noClickCount = 0;
+        let letterOpened = false;
+        const animationSceneIndex = scenes.findIndex((scene) => scene.contains(animationFrame));
+
+        function showScene(index) {
+            if (index !== animationSceneIndex) {
+                animationFrame.contentWindow.postMessage("pause-explainer", "*");
+            }
+            currentScene = index;
+            scenes.forEach((scene, sceneIndex) => {
+                scene.hidden = sceneIndex !== currentScene;
+                if (sceneIndex === currentScene) {
+                    scene.classList.remove("scene");
+                    void scene.offsetWidth;
+                    scene.classList.add("scene");
+                }
+            });
+
+            const step = currentScene + 1;
+            storyCount.textContent = `หน้า ${step} จาก ${scenes.length}`;
+            progressTrack.setAttribute("aria-valuenow", String(step));
+            progressBar.style.width = `${(step / scenes.length) * 100}%`;
+            nextButton.hidden = currentScene === scenes.length - 1;
+            nextButton.textContent = currentScene === animationSceneIndex ? "ไปเปิดจดหมาย →" :
+                currentScene === scenes.length - 2 ? "อ่านจดหมายท้ายเรื่อง →" : "เล่าต่อ →";
+            if (currentScene === animationSceneIndex) {
+                animationFrame.focus();
+            } else if (currentScene === scenes.length - 1) {
+                openLetterButton.focus();
+            }
+        }
+
+        nextButton.addEventListener("click", () => {
+            if (currentScene < scenes.length - 1) {
+                showScene(currentScene + 1);
+            }
+        });
+
+        window.addEventListener("message", (event) => {
+            if (event.source === animationFrame.contentWindow && event.data === "open-letter-page") {
+                showScene(scenes.length - 1);
+            }
+        });
+
+        openLetterButton.addEventListener("click", () => {
+            if (letterOpened) {
+                return;
+            }
+            letterOpened = true;
+            revealContent.hidden = false;
+            openLetterButton.hidden = true;
+            yesButton.focus();
+        });
+
+        document.querySelectorAll(".memory-photo").forEach((photoButton) => {
+            photoButton.addEventListener("click", () => {
+                const photo = photoButton.querySelector("img");
+                photoTrigger = photoButton;
+                zoomedPhoto.src = photo.src;
+                zoomedPhoto.alt = photo.alt;
+                photoDialog.showModal();
+                photoDialogClose.focus();
+            });
+        });
+
+        photoDialogClose.addEventListener("click", () => {
+            photoDialog.close();
+        });
+
+        photoDialog.addEventListener("keydown", (event) => {
+            if (event.key === "Escape") {
+                event.preventDefault();
+                photoDialog.close();
+            }
+        });
+
+        photoDialog.addEventListener("click", (event) => {
+            if (event.target === photoDialog) {
+                photoDialog.close();
+            }
+        });
+
+        photoDialog.addEventListener("close", () => {
+            photoTrigger?.focus();
+        });
+
+        yesButton.addEventListener("click", () => {
+            loveDialog.showModal();
+            closeDialog.focus();
+        });
+
+        noButton.addEventListener("click", () => {
+            noClickCount += 1;
+            if (noClickCount === 1) {
+                answerStatus.textContent = "รับทราบแล้วนะ 💛";
+            } else if (noClickCount === 2) {
+                answerStatus.textContent = "";
+            } else {
+                answerStatus.textContent = "💛";
+                noButton.hidden = true;
+            }
+        });
+
+        closeDialog.addEventListener("click", () => {
+            loveDialog.close();
+            yesButton.focus();
+        });
+
+        loveDialog.addEventListener("click", (event) => {
+            if (event.target === loveDialog) {
+                loveDialog.close();
+                yesButton.focus();
+            }
+        });
+    </script>
+</body>
+</html>
